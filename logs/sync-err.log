@@ -446100,3 +446100,7 @@ From github.com:salaumusst-oss/claude-brain
 There is no candidate for rebasing against among the refs that you just fetched.
 Generally this means that you provided a wildcard refspec which had no
 matches on the remote end.
+To github.com:salaumusst-oss/claude-brain.git
+   ab50b2c8f0..c20fb7c622  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
