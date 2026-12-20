@@ -482084,3 +482084,9 @@ To github.com:salaumusst-oss/claude-brain.git
    2fcc4d8282..3b34389a37  main -> main
 error: cannot pull with rebase: You have unstaged changes.
 error: please commit or stash them.
+Connection to github.com closed by remote host.
+client_loop: send disconnect: Broken pipe
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
