@@ -485789,3 +485789,5 @@ error: Please commit or stash them.
 To github.com:salaumusst-oss/claude-brain.git
  ! [remote rejected]       main -> main (cannot lock ref 'refs/heads/main': is at 71dcb6107b249850f018e4b5e1694f141f145fe2 but expected 002beb8febea5e316f7425eac2258841825efcdb)
 error: failed to push some refs to 'github.com:salaumusst-oss/claude-brain.git'
+From github.com:salaumusst-oss/claude-brain
+ * branch                  main       -> FETCH_HEAD
