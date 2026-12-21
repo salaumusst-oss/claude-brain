@@ -483042,3 +483042,7 @@ To github.com:salaumusst-oss/claude-brain.git
    0098376bcc..e63be1ce9b  main -> main
 error: cannot pull with rebase: You have unstaged changes.
 error: please commit or stash them.
+To github.com:salaumusst-oss/claude-brain.git
+   e63be1ce9b..ac7671ebd8  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
