@@ -500347,3 +500347,7 @@ Please make sure you have the correct access rights
 and the repository exists.
 error: cannot pull with rebase: You have unstaged changes.
 error: please commit or stash them.
+To github.com:salaumusst-oss/claude-brain.git
+   ee92de6d6a..5e7ad1a9eb  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
