@@ -504638,3 +504638,7 @@ Please make sure you have the correct access rights
 and the repository exists.
 From github.com:salaumusst-oss/claude-brain
  * branch                  main       -> FETCH_HEAD
+To github.com:salaumusst-oss/claude-brain.git
+   a3a8ed11e2..0862f316dd  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
