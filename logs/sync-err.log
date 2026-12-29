@@ -510592,3 +510592,4 @@ To github.com:salaumusst-oss/claude-brain.git
    a6b0c3169a..d8d2968aad  main -> main
 From github.com:salaumusst-oss/claude-brain
  * branch                  main       -> FETCH_HEAD
+fatal: Cannot rebase onto multiple branches.
