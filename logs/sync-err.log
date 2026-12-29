@@ -509400,3 +509400,6 @@ Please make sure you have the correct access rights
 and the repository exists.
 error: cannot pull with rebase: You have unstaged changes.
 error: please commit or stash them.
+To github.com:salaumusst-oss/claude-brain.git
+ ! [remote rejected]       main -> main (cannot lock ref 'refs/heads/main': is at 6d08ae6689710fe4d931323bc498e1fd5e2da171 but expected 18027a6b8b1d06d9e478e6d0568b72fdb970e7e8)
+error: failed to push some refs to 'github.com:salaumusst-oss/claude-brain.git'
