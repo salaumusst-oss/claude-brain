@@ -512148,3 +512148,8 @@ To github.com:salaumusst-oss/claude-brain.git
    f02ca64e47..ac8098c44a  main -> main
 From github.com:salaumusst-oss/claude-brain
  * branch                  main       -> FETCH_HEAD
+To github.com:salaumusst-oss/claude-brain.git
+ ! [remote rejected]       main -> main (cannot lock ref 'refs/heads/main': is at 4fb39ca9bcade529a4ecb4759ce3f922cd902c6e but expected a9511c49e8326f4a3a87b787ac609428e8c9339c)
+error: failed to push some refs to 'github.com:salaumusst-oss/claude-brain.git'
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
