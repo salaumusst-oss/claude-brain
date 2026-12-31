@@ -517758,3 +517758,7 @@ To github.com:salaumusst-oss/claude-brain.git
    0ac6951f6f..4ecc7a65ea  main -> main
 From github.com:salaumusst-oss/claude-brain
  * branch                  main       -> FETCH_HEAD
+To github.com:salaumusst-oss/claude-brain.git
+   dd44d75d41..7920a79763  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
