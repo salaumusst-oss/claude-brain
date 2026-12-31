@@ -517574,3 +517574,7 @@ To github.com:salaumusst-oss/claude-brain.git
 error: failed to push some refs to 'github.com:salaumusst-oss/claude-brain.git'
 From github.com:salaumusst-oss/claude-brain
  * branch                  main       -> FETCH_HEAD
+To github.com:salaumusst-oss/claude-brain.git
+   a282b326e2..c89f0d97b0  main -> main
+error: cannot pull with rebase: You have unstaged changes.
+error: please commit or stash them.
